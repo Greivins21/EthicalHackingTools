@@ -61,17 +61,49 @@ Common Search Operators:
 Examples:
 
 Find PDF documents indexed under a domain:
-
+```
 site:example.com filetype:pdf
+```
+![alt text](images/google_dorks1.png)
 
 Find pages containing a particular term in their title:
-
+```
 site:example.com intitle:documentation
+```
 
+![alt text](images/google_dorks2.png)
 Find URLs containing a specific keyword:
-
+```
 site:example.com inurl:portal
+```
+
+![alt text](images/google_dorks3.png)
+Check out more on the [Google Hacking Database](https://www.exploit-db.com/google-hacking-database)
+
 ### Shodan
+
+[Shodan](https://www.shodan.io/) is a search engine designed to discover internet-connected devices and services.
+
+Unlike traditional search engines, it focuses on identifying exposed infrastructure, including servers, routers, databases, and other network-connected devices.
+
+It can provide information such as:
+
+- IP addresses.
+- Open ports.
+- Detected services.
+- Service banners.
+- Software versions.
+- Geographic and organizational information
+
+Example query for finding MongoDb servers in Beijing, China:
+
+```
+"MongoDB Server Information" port:27017 -authentication country:"CN" city:"Beijing"
+```
+
+![alt text](images/shodan.png)
+
+Check out more query examples on [this](https://github.com/cybersnippets/Shodan-search-cheat-sheet) Shodan Cheatsheet repository.
 
 ### Other OSINTS
 
@@ -89,6 +121,6 @@ It reports 64 detection engines have flagged the file as malicious. Additionally
 Specifically, AnyRun is nice to observe the execution of suspicious files in sandbox environments. Check for example [this sample](https://app.any.run/tasks/bb8f3de3-a482-4587-b8fe-e316cc5dfed7/?_gl=1*mpjhvy*_gcl_au*Mjg0Mzc3NjYxLjE3OTczNjAyNjU.*_ga*MTgzMDA0OTU2MS4xNzk3MzYwMjUz*_ga_53KB74YDZR*czE3OTczNjAyNTIkbzEkZzEkdDE3OTczNjA2MzIkajYwJGwwJGgxOTY4MjU0MjI5) of the WannaCry ransomware:
 ![alt text](images/AnyrunWannacry.png)
 
-Last but not least the [OSINT Framework](https://osintframework.com/) site provides a great list of OSINTs and classifies them by category.
+Last but not least, the [OSINT Framework](https://osintframework.com/) site provides a great list of OSINTs and classifies them by category.
 
-![alt text](OSINTFramework.png)
+![alt text](images/OSINTFramework.png)
