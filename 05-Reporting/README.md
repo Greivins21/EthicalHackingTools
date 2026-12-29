@@ -4,9 +4,8 @@ Reporting turns assessment evidence into clear, actionable guidance. A useful re
 
 Keep statements factual, distinguish confirmed evidence from assumptions, and tailor recommendations to the affected organization. Share reports only with authorized recipients and follow agreed retention and disclosure rules.
 
-## Notes
+## Overview
 
-- [Dradis](./dradis.md) — collaborative organization of assessment findings and evidence.
-- [Faraday](./faraday.md) — a collaborative workspace for managing security assessment data.
-
-Screenshots and diagrams for this topic belong in [`images/`](./images/).
+- [Report Planning and Information Collection](./report-planning-and-information-collection.md) — planning the assessment, collecting evidence, and organizing findings with Dradis and Faraday.
+- [Report Structure](./report-structure.md) — report sections, executive summaries, and vulnerability write-ups.
+- [Writing and Quality Assurance](./writing-and-quality-assurance.md) — professional writing guidelines and final report review.

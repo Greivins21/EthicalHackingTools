@@ -61,19 +61,23 @@ Common Search Operators:
 Examples:
 
 Find PDF documents indexed under a domain:
-```
+
+```bash
 site:example.com filetype:pdf
 ```
+
 ![alt text](images/google_dorks1.png)
 
 Find pages containing a particular term in their title:
-```
+
+```bash
 site:example.com intitle:documentation
 ```
 
 ![alt text](images/google_dorks2.png)
 Find URLs containing a specific keyword:
-```
+
+```bash
 site:example.com inurl:portal
 ```
 
@@ -97,7 +101,7 @@ It can provide information such as:
 
 Example query for finding MongoDb servers in Beijing, China:
 
-```
+```bash
 "MongoDB Server Information" port:27017 -authentication country:"CN" city:"Beijing"
 ```
 

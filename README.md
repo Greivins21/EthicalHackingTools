@@ -1,6 +1,6 @@
 # Ethical Hacking – Tools, Techniques & Exercises
 
-A practical knowledge base documenting tools, techniques, and concepts covered throughout my Ethical Hacking course.
+A practical knowledge base documenting tools, techniques, and concepts covered throughout my Ethical Hacking course. All together with some personal notes.
 
 This repository combines theoretical notes with practical exercises, command examples, screenshots, and observations obtained while experimenting with different cybersecurity tools.
 
@@ -48,26 +48,32 @@ ethical-hacking/
 │
 └── 05-Reporting/
     ├── README.md
-    ├── dradis.md
-    ├── faraday.md
+    ├── report-planning.md
+    ├── report-structure.md
+    ├── writing-and-quality-assurance.md
     └── images/
 ```
 
 ## Topics Covered
 
 ### 01. Footprinting & Fingerprinting
+
 This topic covers how to build an authorized, evidence-based picture of a target environment. It includes public-source research, asset discovery, and the identification of exposed network services and technologies.
 
 ### 02. Exploitation
+
 This topic explains how security weaknesses can affect systems and applications, and how controlled validation helps measure risk. Notes emphasize approved lab environments, impact limitation, and defensive remediation rather than operational attack instructions.
 
 ### 03. Post-exploitation
+
 This topic examines what an authorized assessor should evaluate after a weakness has been validated: the potential scope of access, paths between systems, sensitive-data exposure, and persistence risks. It also highlights monitoring and containment.
 
 ### 04. Covering Tracks
+
 This topic covers how network routing and log handling affect attribution and incident investigation. The focus is on understanding defensive visibility, preserving evidence, and detecting attempts to conceal activity.
 
 ### 05. Reporting
+
 This topic is about turning assessment observations into clear, reproducible findings. It includes evidence management, collaborative workflows, risk communication, and tools that support security assessment reporting.
 
 ## Documentation Format
@@ -77,15 +83,15 @@ Each tool or technique will be documented using a consistent structure:
 1. **Overview:** What the tool does and its primary purpose.
 2. **Use Cases:** Where and why it is useful during a security assessment.
 3. **Practical Examples:** Commands, configurations, and execution examples.
-4. **Lab Results:** Observations and explanations of the results.
-5. **Screenshots:** Visual evidence from practical exercises.
-6. **References:** Official documentation and additional learning resources.
+4. **Screenshots:** Visual evidence from practical exercises.
+5. **References:** Official documentation and additional learning resources.
 
 ## Lab Environment
 
 Practical exercises are performed using isolated virtual machines and controlled environments whenever possible.
 
 The documentation may include:
+
 - Linux and Windows environments.
 - Kali Linux.
 - VirtualBox virtual machines.
@@ -106,5 +112,3 @@ Never use these techniques against systems, networks, or applications without ex
 - Build a personal reference for future cybersecurity projects and professional activities.
 
 ---
-
-*This repository is continuously evolving as new tools, exercises, and techniques are explored.*
